@@ -1,0 +1,17 @@
+# lingkungan Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# bobot model besar (unduh terpisah, lihat README); classifier nama yang kecil tetap disertakan
+app/model/*
+!app/model/dinov2_head.npz
+*.safetensors
+*.pt
+
+# data gameplay (aset game, tidak didistribusikan)
+data/
+*.mkv
+*.mp4
+*.zip
