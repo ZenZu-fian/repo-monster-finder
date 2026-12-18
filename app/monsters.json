@@ -1,0 +1,359 @@
+{
+ "_sumber_tips": "Diringkas dan diterjemahkan dari Destructoid, 'How to beat every monster in R.E.P.O.' (https://www.destructoid.com/how-to-beat-every-monster-in-r-e-p-o/); Pony dari dq7reimagined.com 'R.E.P.O. Horse (Pony): How to Survive & Kill It' dan Steam Community 'The Full Guide - REPO'; tambahan Rugrat dan Trudge dari Dot Esports. sikap: hindari / hati-hati / lawan (menentukan warna label aksi). Query = frasa deskripsi yang sama dengan pelabelan dan fine-tuning; jangan diubah kecuali model dilatih ulang.",
+ "monsters": [
+  {
+   "key": "animal",
+   "name": "Animal",
+   "query": "pale hairless six-legged creature",
+   "tips": [
+    "Cukup lemah: pukul atau tembak.",
+    "Kalau sudah cukup kuat, angkat lalu jatuhkan ke lubang.",
+    "Jauhkan C.A.R.T. dari jalurnya yang tidak menentu."
+   ],
+   "sikap": "lawan",
+   "aksi": "BISA DILAWAN",
+   "senjata": "Handgun, Baseball Bat"
+  },
+  {
+   "key": "apexpredator",
+   "name": "Apex Predator",
+   "query": "small yellow duckling",
+   "tips": [
+    "Jangan diangkat.",
+    "Tembak dengan Shotgun.",
+    "Atau pancing ke lubang, kuali, atau Extraction Point."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "JANGAN DIANGKAT",
+   "senjata": "Shotgun"
+  },
+  {
+   "key": "banger",
+   "name": "Banger",
+   "query": "tiny walking skull",
+   "tips": [
+    "Angkat lalu lempar jauh sebelum meledak.",
+    "Atau pancing ke monster yang lebih kuat seperti Robe, Clown, atau Trudge."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "LEMPAR JAUH",
+   "senjata": "Tangan kosong"
+  },
+  {
+   "key": "bella",
+   "name": "Bella",
+   "query": "red tricycle",
+   "tips": [
+    "Biarkan saja.",
+    "Menyingkir dari jalurnya kalau terdengar bunyi belnya."
+   ],
+   "sikap": "hindari",
+   "aksi": "MENYINGKIR",
+   "senjata": "Tidak perlu dilawan"
+  },
+  {
+   "key": "birthdayboy",
+   "name": "Birthday Boy",
+   "query": "birthday boy",
+   "tips": [
+    "Jangan memecahkan balon merahnya.",
+    "Balon yang pecah membuatnya menyerang."
+   ],
+   "sikap": "hindari",
+   "aksi": "JANGAN PECAHKAN BALON",
+   "senjata": "Tidak perlu dilawan"
+  },
+  {
+   "key": "bowtie",
+   "name": "Bowtie",
+   "query": "big white marshmallow figure",
+   "tips": [
+    "Kalahkan dengan senjata jarak dekat.",
+    "Hati-hati dengan tiupan anginnya di dekat lubang."
+   ],
+   "sikap": "lawan",
+   "aksi": "BISA DILAWAN",
+   "senjata": "Frying Pan, Baseball Bat"
+  },
+  {
+   "key": "chef",
+   "name": "Chef",
+   "query": "green frog chef",
+   "tips": [
+    "Lari saat ia menerjang.",
+    "Pancing ke lava atau lubang."
+   ],
+   "sikap": "hindari",
+   "aksi": "LARI",
+   "senjata": "Lingkungan (lava, lubang)"
+  },
+  {
+   "key": "cleanupcrew",
+   "name": "Cleanup Crew",
+   "query": "bulky monster covered in heads",
+   "tips": [
+    "Jangan berdiri di jalurnya; kepalanya lambat mengejar.",
+    "Tembak badannya dengan senjata api."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "JANGAN MENGHALANGI",
+   "senjata": "Senjata api"
+  },
+  {
+   "key": "clown",
+   "name": "Clown",
+   "query": "sinister clown",
+   "tips": [
+    "Lumpuhkan dengan Tranq Gun.",
+    "Hindari lasernya dengan jongkok, lompat, atau berlindung."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "LUMPUHKAN",
+   "senjata": "Tranq Gun"
+  },
+  {
+   "key": "elsa",
+   "name": "Elsa",
+   "query": "small white puppy",
+   "tips": [
+    "Elus supaya tetap tenang.",
+    "Atau lumpuhkan dan tembak sebelum ia berubah wujud."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "TENANGKAN",
+   "senjata": "Senjata api"
+  },
+  {
+   "key": "gambit",
+   "name": "Gambit",
+   "query": "roulette wheel monster",
+   "tips": [
+    "Tembak dua kali.",
+    "Atau berlindung supaya tidak tertangkap."
+   ],
+   "sikap": "lawan",
+   "aksi": "TEMBAK",
+   "senjata": "Senjata api"
+  },
+  {
+   "key": "gnome",
+   "name": "Gnome",
+   "query": "bearded garden gnome",
+   "tips": [
+    "Angkat lalu jatuhkan atau banting untuk menghancurkannya."
+   ],
+   "sikap": "lawan",
+   "aksi": "BANTING",
+   "senjata": "Tangan kosong"
+  },
+  {
+   "key": "headgrab",
+   "name": "Headgrab",
+   "query": "headless humanoid with claws",
+   "tips": [
+    "Serang saat ia beristirahat atau sebelum kombonya.",
+    "Lepas helmnya untuk melumpuhkannya."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "SERANG SAAT DIAM",
+   "senjata": "Senjata jarak dekat"
+  },
+  {
+   "key": "headman",
+   "name": "Headman",
+   "query": "giant floating skull",
+   "tips": [
+    "Putus garis pandang lewat pintu atau penghalang.",
+    "Lawan dengan Shotgun, Handgun, atau Tranq Gun.",
+    "Ranjau tidak mempan."
+   ],
+   "sikap": "hindari",
+   "aksi": "PUTUS PANDANGAN",
+   "senjata": "Shotgun, Handgun, Tranq Gun"
+  },
+  {
+   "key": "hearthugger",
+   "name": "Heart Hugger",
+   "query": "venus flytrap plant",
+   "tips": [
+    "Berlindung dari sinarnya.",
+    "Serang sebelum ia berubah wujud."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "BERLINDUNG",
+   "senjata": "Senjata apa saja"
+  },
+  {
+   "key": "hunter",
+   "name": "Hunter (Huntsman)",
+   "query": "blind man with shotgun",
+   "tips": [
+    "Jangan berisik.",
+    "Lumpuhkan dengan Tranq Gun atau Stun Grenade.",
+    "Lanjutkan dengan ranjau dan senjata api."
+   ],
+   "sikap": "hindari",
+   "aksi": "JANGAN BERISIK",
+   "senjata": "Tranq Gun, Stun Grenade, ranjau"
+  },
+  {
+   "key": "loom",
+   "name": "Loom",
+   "query": "dark cloaked woman",
+   "tips": [
+    "Sangat berbahaya dari dekat.",
+    "Tembak dari jauh; Baseball Bat bisa melumpuhkannya."
+   ],
+   "sikap": "hindari",
+   "aksi": "JAGA JARAK",
+   "senjata": "Senjata api, Baseball Bat"
+  },
+  {
+   "key": "mentalist",
+   "name": "Mentalist",
+   "query": "floating brain alien",
+   "tips": [
+    "Lumpuhkan dengan Tranq Gun.",
+    "Atau pancing ke ranjau dari jauh."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "LUMPUHKAN",
+   "senjata": "Tranq Gun, ranjau"
+  },
+  {
+   "key": "oogly",
+   "name": "Oogly",
+   "query": "giant fly",
+   "tips": [
+    "Hindari sorot lampu hijaunya.",
+    "Menembaknya akan membuatnya menyerang."
+   ],
+   "sikap": "hindari",
+   "aksi": "HINDARI SOROT HIJAU",
+   "senjata": "Jangan ditembak"
+  },
+  {
+   "key": "peeper",
+   "name": "Peeper",
+   "query": "giant eyeball",
+   "tips": [
+    "Putus kontak mata: sembunyi, keluar ruangan, atau angkat barang.",
+    "Setelah aman, habisi dengan Handgun."
+   ],
+   "sikap": "hindari",
+   "aksi": "JANGAN DITATAP",
+   "senjata": "Handgun"
+  },
+  {
+   "key": "pony",
+   "name": "Pony",
+   "query": "brown horse with long tongue",
+   "tips": [
+    "Bergerak ke samping untuk menghindari lasso lidahnya.",
+    "Jauhi kaki belakangnya (tendangan belakang).",
+    "Kalau ia hilang dari pandangan, lihat ke atas: ia bisa merayap di langit-langit.",
+    "Putus garis pandang dengan dinding atau penghalang."
+   ],
+   "sikap": "hindari",
+   "aksi": "HINDARI LIDAHNYA",
+   "senjata": "Senjata api"
+  },
+  {
+   "key": "reaper",
+   "name": "Reaper",
+   "query": "scarecrow with blades",
+   "tips": [
+    "Lari, jongkok, dan sembunyi sampai ia kehilangan jejak.",
+    "Atau lumpuhkan lalu serang."
+   ],
+   "sikap": "hindari",
+   "aksi": "LARI DAN SEMBUNYI",
+   "senjata": "Senjata apa saja"
+  },
+  {
+   "key": "robe",
+   "name": "Robe",
+   "query": "dark cloaked figure",
+   "tips": [
+    "Jangan melihat wajahnya; berlindung.",
+    "Atau lumpuhkan lalu habisi dengan Shotgun."
+   ],
+   "sikap": "hindari",
+   "aksi": "JANGAN LIHAT WAJAHNYA",
+   "senjata": "Shotgun"
+  },
+  {
+   "key": "rugrat",
+   "name": "Rugrat",
+   "query": "rugrat",
+   "tips": [
+    "Kalahkan setelah beberapa upgrade kekuatan.",
+    "Ia kabur setelah melempar barang; itu kesempatan untuk menyerang."
+   ],
+   "sikap": "lawan",
+   "aksi": "BISA DILAWAN",
+   "senjata": "Senjata jarak dekat, Handgun"
+  },
+  {
+   "key": "shadowchild",
+   "name": "Shadow Child",
+   "query": "black shadow figure",
+   "tips": [
+    "Jangan melihatnya.",
+    "Singkirkan dengan Tumble Launch atau Stun Grenade."
+   ],
+   "sikap": "hindari",
+   "aksi": "JANGAN DILIHAT",
+   "senjata": "Tumble Launch, Stun Grenade"
+  },
+  {
+   "key": "spewer",
+   "name": "Spewer",
+   "query": "green slimy fish creature",
+   "tips": [
+    "Pukul dengan senjata jarak dekat secara tepat.",
+    "Jauhkan rekan dari asamnya."
+   ],
+   "sikap": "lawan",
+   "aksi": "JAUHI ASAMNYA",
+   "senjata": "Senjata jarak dekat"
+  },
+  {
+   "key": "tick",
+   "name": "Tick",
+   "query": "big gray tick",
+   "tips": [
+    "Jangan diangkat: ia menguras nyawa.",
+    "Bunuh setelah ia kenyang untuk mendapat life orb."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "JANGAN DIANGKAT",
+   "senjata": "Senjata apa saja"
+  },
+  {
+   "key": "trudge",
+   "name": "Trudge",
+   "query": "armored knight with club",
+   "tips": [
+    "Hindari ruangannya.",
+    "Jangan naik ke tempat tinggi atau ke atas furnitur.",
+    "Atau lumpuhkan dengan Tranq Gun lalu lawan dengan Shotgun dan ranjau."
+   ],
+   "sikap": "hindari",
+   "aksi": "HINDARI",
+   "senjata": "Tranq Gun, Shotgun, ranjau"
+  },
+  {
+   "key": "upscream",
+   "name": "Upscream",
+   "query": "four-legged crawler",
+   "tips": [
+    "Lumpuhkan, lalu lempar keluar peta atau pukul.",
+    "Jauhi jangkauannya di dekat lubang."
+   ],
+   "sikap": "hati-hati",
+   "aksi": "LUMPUHKAN",
+   "senjata": "Senjata jarak dekat"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Aplikasi desktop (Windows/Linux, Python 3.10–3.12)
+# Untuk GPU NVIDIA, pasang PyTorch versi CUDA lebih dulu sesuai petunjuk https://pytorch.org/get-started/locally/
+torch>=2.1
+transformers>=4.46
+pillow>=10.0
+numpy>=1.24
+mss>=9.0
+pynput>=1.7

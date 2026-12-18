@@ -1,0 +1,16 @@
+# Lingkungan notebook (Google Colab, Python 3.12, runtime GPU)
+# Paket ini sudah tersedia di Colab kecuali yang ditandai "pasang"; notebook memasangnya sendiri.
+# ffmpeg (bawaan Colab) dipakai untuk ekstraksi frame.
+torch>=2.1
+torchvision
+transformers>=4.46        # pasang -U di REPO_GroundingDINO
+ultralytics>=8.3          # pasang (YOLO11, pelabelan Tick)
+jupyter_bbox_widget       # pasang (anotasi manual test set)
+ipywidgets
+scikit-learn>=1.3
+scipy>=1.10
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pillow>=10.0
+packaging
