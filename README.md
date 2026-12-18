@@ -1,6 +1,6 @@
 # R.E.P.O. Monster Finder — Visual Grounding untuk Monster Video Game R.E.P.O.
 
-Tugas besar Visi Komputer (track **Visual Grounding**) · Andi Alfian Wahyudi (103012300190), S1 Informatika, Telkom University.
+Tugas besar Visi Komputer (track **Visual Grounding**) · S1 Informatika, Telkom University.
 
 Proyek ini melokalisasi dan menamai 29 jenis monster di video game R.E.P.O. dari tangkapan layar, memakai model grounding open-vocabulary (Grounding DINO dan OWLv2). Isinya:
 
